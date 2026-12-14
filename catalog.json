@@ -1,0 +1,4262 @@
+[
+ {
+  "id": "aot",
+  "title": "هجوم العمالقة",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "تعيش البشرية خلف جدران شاهقة لحمايتها من عمالقة يلتهمون البشر، حتى تبدأ رحلة كشف الحقيقة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "naruto",
+  "title": "ناروتو شيبودن",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "يعود ناروتو إلى قريته بعد تدريب شاق ليواجه أعداء أقوياء في طريقه لتحقيق حلمه.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "23 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "23 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "onepiece",
+  "title": "ون بيس",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "ينطلق لوفي وطاقمه في رحلة بحرية مليئة بالمغامرات بحثاً عن كنز ون بيس.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "demonslayer",
+  "title": "قاتل الشياطين",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "ينضم تانجيرو إلى قتلة الشياطين لحماية شقيقته ومواجهة الشياطين.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "jjk",
+  "title": "جوجوتسو كايسن",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "يدخل يوجي إيتادوري عالم الجوجوتسو لمواجهة اللعنات وحماية الناس.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "mha",
+  "title": "أكاديمية بطلي",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#24492d,#181226)",
+  "poster": "",
+  "desc": "يسعى إيزوكو ميدوريا ليصبح بطلاً خارقاً في عالم يمتلك معظم سكانه قدرات خاصة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "hxh",
+  "title": "القناص",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "يخوض غون اختبار الصيادين للعثور على والده واكتشاف أسرار العالم.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "23 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "23 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "fmab",
+  "title": "الكيميائي المعدني",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#592222,#181226)",
+  "poster": "",
+  "desc": "يبحث شقيقان عن حجر الفيلسوف لاستعادة ما فقداه في تجربة كيميائية.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "dbs",
+  "title": "دراغون بول سوبر",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c4514,#181226)",
+  "poster": "",
+  "desc": "يواصل غوكو وأصدقاؤه خوض معارك كونية ضد خصوم أقوياء من أكوان مختلفة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "ninjago",
+  "title": "أبطال النينجا",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#3d225c,#181226)",
+  "poster": "",
+  "desc": "يتدرب أبطال النينجا للدفاع عن مدينتهم ضد قوى الظلام.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "22 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "22 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "deathnote",
+  "title": "مذكرة الموت",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#2d293d,#181226)",
+  "poster": "",
+  "desc": "تبدأ مواجهة ذهنية حادة بعد العثور على مذكرة تمنح قدرة خطيرة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "23 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "23 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "kungfupanda",
+  "title": "كونغ فو باندا",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#4a3219,#181226)",
+  "poster": "",
+  "desc": "يتحول الباندا بو إلى محارب التنين لحماية وادي السلام.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "22 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "22 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "bleach",
+  "title": "بليتش",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "يكتسب إيتشيغو قوى شينيغامي ويكرّس نفسه لحماية الأحياء ومحاربة الأرواح الشريرة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "drstone",
+  "title": "دكتور ستون",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#24492d,#181226)",
+  "poster": "",
+  "desc": "بعد تحجّر البشرية لآلاف السنين، يستخدم سنكو العلم لإعادة بناء الحضارة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "blackclover",
+  "title": "بلاك كلوفر",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "يولد آستا بلا سحر في عالم يعتمد عليه، لكنه يحلم بأن يصبح إمبراطور السحرة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "tokyoghoul",
+  "title": "طوكيو غول",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#592222,#181226)",
+  "poster": "",
+  "desc": "يتحول كانيكي إلى نصف غول بعد حادثة، ويعيش بين عالمي البشر والغيلان.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "conan",
+  "title": "المحقق كونان",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "يتحول المحقق الشاب شينيتشي إلى طفل ويواصل حل الألغاز الغامضة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "haikyuu",
+  "title": "هايكيو",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "يسعى هيناتا لتحقيق حلمه في كرة الطائرة مع فريق مدرسته.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "sao",
+  "title": "سورد آرت أونلاين",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "يجد كيريتو نفسه محبوساً داخل لعبة واقع افتراضي خطيرة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "fairytail",
+  "title": "فيري تيل",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "ينضم ناتسو إلى نقابة السحرة فيري تيل ويخوض معها مغامرات كبيرة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "slamdunk",
+  "title": "سلام دانك",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#5c4514,#181226)",
+  "poster": "",
+  "desc": "ينضم هاناميتشي ساكاراغي إلى فريق كرة السلة في مدرسته ويكتشف شغفه باللعبة.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "captain",
+  "title": "الكابتن ماجد",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#24492d,#181226)",
+  "poster": "",
+  "desc": "يقود ماجد فريقه نحو الفوز في بطولات كرة القدم.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "tomjerry",
+  "title": "توم وجيري",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#4a3219,#181226)",
+  "poster": "",
+  "desc": "مطاردات طريفة لا تنتهي بين القط توم والفأر جيري.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "7 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "7 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "spongebob",
+  "title": "سبونج بوب",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c4514,#181226)",
+  "poster": "",
+  "desc": "يعيش سبونج بوب مغامرات مضحكة مع أصدقائه في مدينة بيكيني بوتوم.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "11 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "11 دقيقة",
+    "url": ""
+   }
+  ]
+ },
+ {
+  "id": "dubbed_extra_1",
+  "title": "عمل 1",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_2",
+  "title": "عمل 2",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_3",
+  "title": "عمل 3",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_4",
+  "title": "عمل 4",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_5",
+  "title": "عمل 5",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_6",
+  "title": "عمل 6",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_7",
+  "title": "عمل 7",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_8",
+  "title": "عمل 8",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_9",
+  "title": "عمل 9",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_10",
+  "title": "عمل 10",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_11",
+  "title": "عمل 11",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_12",
+  "title": "عمل 12",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_13",
+  "title": "عمل 13",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_14",
+  "title": "عمل 14",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_15",
+  "title": "عمل 15",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_16",
+  "title": "عمل 16",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_17",
+  "title": "عمل 17",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_18",
+  "title": "عمل 18",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_19",
+  "title": "عمل 19",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_20",
+  "title": "عمل 20",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_21",
+  "title": "عمل 21",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_22",
+  "title": "عمل 22",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_23",
+  "title": "عمل 23",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_24",
+  "title": "عمل 24",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_25",
+  "title": "عمل 25",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_26",
+  "title": "عمل 26",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_27",
+  "title": "عمل 27",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_28",
+  "title": "عمل 28",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_29",
+  "title": "عمل 29",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_30",
+  "title": "عمل 30",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_31",
+  "title": "عمل 31",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_32",
+  "title": "عمل 32",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_33",
+  "title": "عمل 33",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_34",
+  "title": "عمل 34",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_35",
+  "title": "عمل 35",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "dubbed_extra_36",
+  "title": "عمل 36",
+  "cat": "dubbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_1",
+  "title": "عمل 1",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_2",
+  "title": "عمل 2",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_3",
+  "title": "عمل 3",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_4",
+  "title": "عمل 4",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_5",
+  "title": "عمل 5",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_6",
+  "title": "عمل 6",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_7",
+  "title": "عمل 7",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_8",
+  "title": "عمل 8",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_9",
+  "title": "عمل 9",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_10",
+  "title": "عمل 10",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_11",
+  "title": "عمل 11",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_12",
+  "title": "عمل 12",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_13",
+  "title": "عمل 13",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_14",
+  "title": "عمل 14",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_15",
+  "title": "عمل 15",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_16",
+  "title": "عمل 16",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_17",
+  "title": "عمل 17",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_18",
+  "title": "عمل 18",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_19",
+  "title": "عمل 19",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_20",
+  "title": "عمل 20",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_21",
+  "title": "عمل 21",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_22",
+  "title": "عمل 22",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_23",
+  "title": "عمل 23",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_24",
+  "title": "عمل 24",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_25",
+  "title": "عمل 25",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_26",
+  "title": "عمل 26",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_27",
+  "title": "عمل 27",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_28",
+  "title": "عمل 28",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_29",
+  "title": "عمل 29",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_30",
+  "title": "عمل 30",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_31",
+  "title": "عمل 31",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_32",
+  "title": "عمل 32",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_33",
+  "title": "عمل 33",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_34",
+  "title": "عمل 34",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_35",
+  "title": "عمل 35",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "subbed_extra_36",
+  "title": "عمل 36",
+  "cat": "subbed",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_1",
+  "title": "عمل 1",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_2",
+  "title": "عمل 2",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_3",
+  "title": "عمل 3",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_4",
+  "title": "عمل 4",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_5",
+  "title": "عمل 5",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_6",
+  "title": "عمل 6",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_7",
+  "title": "عمل 7",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_8",
+  "title": "عمل 8",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_9",
+  "title": "عمل 9",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_10",
+  "title": "عمل 10",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_11",
+  "title": "عمل 11",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_12",
+  "title": "عمل 12",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_13",
+  "title": "عمل 13",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_14",
+  "title": "عمل 14",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_15",
+  "title": "عمل 15",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_16",
+  "title": "عمل 16",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_17",
+  "title": "عمل 17",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_18",
+  "title": "عمل 18",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_19",
+  "title": "عمل 19",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_20",
+  "title": "عمل 20",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_21",
+  "title": "عمل 21",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_22",
+  "title": "عمل 22",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_23",
+  "title": "عمل 23",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_24",
+  "title": "عمل 24",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_25",
+  "title": "عمل 25",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_26",
+  "title": "عمل 26",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_27",
+  "title": "عمل 27",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_28",
+  "title": "عمل 28",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_29",
+  "title": "عمل 29",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_30",
+  "title": "عمل 30",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_31",
+  "title": "عمل 31",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_32",
+  "title": "عمل 32",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_33",
+  "title": "عمل 33",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_34",
+  "title": "عمل 34",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_35",
+  "title": "عمل 35",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "cartoon_extra_36",
+  "title": "عمل 36",
+  "cat": "cartoon",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_1",
+  "title": "عمل 1",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_2",
+  "title": "عمل 2",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_3",
+  "title": "عمل 3",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_4",
+  "title": "عمل 4",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_5",
+  "title": "عمل 5",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_6",
+  "title": "عمل 6",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_7",
+  "title": "عمل 7",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_8",
+  "title": "عمل 8",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_9",
+  "title": "عمل 9",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_10",
+  "title": "عمل 10",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_11",
+  "title": "عمل 11",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_12",
+  "title": "عمل 12",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_13",
+  "title": "عمل 13",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_14",
+  "title": "عمل 14",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_15",
+  "title": "عمل 15",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_16",
+  "title": "عمل 16",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_17",
+  "title": "عمل 17",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_18",
+  "title": "عمل 18",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_19",
+  "title": "عمل 19",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_20",
+  "title": "عمل 20",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_21",
+  "title": "عمل 21",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_22",
+  "title": "عمل 22",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_23",
+  "title": "عمل 23",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_24",
+  "title": "عمل 24",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_25",
+  "title": "عمل 25",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_26",
+  "title": "عمل 26",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_27",
+  "title": "عمل 27",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_28",
+  "title": "عمل 28",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_29",
+  "title": "عمل 29",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_30",
+  "title": "عمل 30",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_31",
+  "title": "عمل 31",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_32",
+  "title": "عمل 32",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_33",
+  "title": "عمل 33",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_34",
+  "title": "عمل 34",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_35",
+  "title": "عمل 35",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "classic_extra_36",
+  "title": "عمل 36",
+  "cat": "classic",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_1",
+  "title": "عمل 1",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_2",
+  "title": "عمل 2",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_3",
+  "title": "عمل 3",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_4",
+  "title": "عمل 4",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_5",
+  "title": "عمل 5",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_6",
+  "title": "عمل 6",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_7",
+  "title": "عمل 7",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_8",
+  "title": "عمل 8",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_9",
+  "title": "عمل 9",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_10",
+  "title": "عمل 10",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_11",
+  "title": "عمل 11",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_12",
+  "title": "عمل 12",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_13",
+  "title": "عمل 13",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_14",
+  "title": "عمل 14",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_15",
+  "title": "عمل 15",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_16",
+  "title": "عمل 16",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_17",
+  "title": "عمل 17",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_18",
+  "title": "عمل 18",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_19",
+  "title": "عمل 19",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_20",
+  "title": "عمل 20",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_21",
+  "title": "عمل 21",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_22",
+  "title": "عمل 22",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_23",
+  "title": "عمل 23",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_24",
+  "title": "عمل 24",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_25",
+  "title": "عمل 25",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_26",
+  "title": "عمل 26",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_27",
+  "title": "عمل 27",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_28",
+  "title": "عمل 28",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_29",
+  "title": "عمل 29",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_30",
+  "title": "عمل 30",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_31",
+  "title": "عمل 31",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#5c3618,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_32",
+  "title": "عمل 32",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#2b4c32,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_33",
+  "title": "عمل 33",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#4c2638,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_34",
+  "title": "عمل 34",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1d3b5c,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_35",
+  "title": "عمل 35",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#1b473b,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ },
+ {
+  "id": "later_extra_36",
+  "title": "عمل 36",
+  "cat": "later",
+  "bg": "linear-gradient(180deg,#3a2266,#181226)",
+  "poster": "",
+  "desc": "بطاقة جاهزة للتعديل: أضف الصورة والوصف والحلقات.",
+  "episodes": [
+   {
+    "title": "الحلقة 1",
+    "duration": "24 دقيقة",
+    "url": ""
+   },
+   {
+    "title": "الحلقة 2",
+    "duration": "24 دقيقة",
+    "url": ""
+   }
+  ],
+  "extra": true
+ }
+]
